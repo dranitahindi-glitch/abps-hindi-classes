@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ABPS Hindi Classes</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {font-family: Arial, sans-serif; margin:0; background:#f4f4f4;}
+header {background:#8e44ad; color:white; padding:20px; text-align:center;}
+nav {background:#5e3370; padding:10px; text-align:center;}
+nav a {color:white; margin:0 15px; text-decoration:none; font-weight:bold;}
+section {background:white; margin:20px; padding:20px; border-radius:8px;}
+h2 {color:#8e44ad;}
+.btn {background:#8e44ad; color:white; padding:10px 15px; text-decoration:none; border-radius:5px;}
+footer {background:#333; color:white; text-align:center; padding:10px;}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>ABPS Hindi Classes</h1>
+<p>Hindi Literature | हिंदी साहित्य</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Courses</a>
+<a href="#">Notes</a>
+<a href="#">YouTube</a>
+<a href="#">Contact</a>
+</nav>
+
+<section>
+<h2>Welcome / स्वागत है</h2>
+<p>यह वेबसाइट हिंदी साहित्य के अध्ययन के लिए बनाई गई है।<br>
+This platform is dedicated to Hindi Literature education.</p>
+</section>
+
+<section>
+<h2>Courses / पाठ्यक्रम</h2>
+<ul>
+<li>Hindi Sahitya (UG & PG)</li>
+<li>Hindi Grammar</li>
+<li>Poetry & Prose</li>
+<li>Competitive Exam Hindi</li>
+</ul>
+</section>
+
+<section>
+<h2>YouTube Classes</h2>
+<a class="btn" href="https://youtube.com/@abpshindiclasses3883" target="_blank">
+Visit YouTube Channel
+</a>
+</section>
+
+<section>
+<h2>Contact</h2>
+<p>Email: dr.anitahindi@gmail.com</p>
+<p>WhatsApp: +91 7014212811</p>
+</section>
+
+<footer>
+<p>© 2025 ABPS Hindi Classes</p>
+</footer>
+
+</body>
+</html>
